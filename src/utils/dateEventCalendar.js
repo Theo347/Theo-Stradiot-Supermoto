@@ -15,7 +15,7 @@ export const seasonsData = [
         countryName: "Belgique",
         type: "Compétition",
         description: "Première manche du championnat de Belgique Supermoto 2027.",
-        link: "https://www.fmb-bmb.be"
+        link: "https://www.fmb-bmb.be/category/sport-tourisme/sport/supermoto-fr/"
       },
       {
         id: 15,
@@ -28,7 +28,7 @@ export const seasonsData = [
         countryName: "Pays-Bas",
         type: "Compétition",
         description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
-        link: "https://www.fmb-bmb.be"
+        link: "https://www.fmb-bmb.be/category/sport-tourisme/sport/supermoto-fr/"
       },
       {
         id: 16,
@@ -41,7 +41,7 @@ export const seasonsData = [
         countryName: "Belgique",
         type: "Compétition",
         description: "Manche du championnat de Belgique Supermoto 2027.",
-        link: "https://www.fmb-bmb.be"
+        link: "https://www.fmb-bmb.be/category/sport-tourisme/sport/supermoto-fr/"
       },
       {
         id: 17,
@@ -54,7 +54,7 @@ export const seasonsData = [
         countryName: "Belgique",
         type: "Compétition",
         description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
-        link: "https://www.fmb-bmb.be"
+        link: "https://www.fmb-bmb.be/category/sport-tourisme/sport/supermoto-fr/"
       },
       {
         id: 18,
@@ -67,7 +67,7 @@ export const seasonsData = [
         countryName: "Pays-Bas",
         type: "Compétition",
         description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
-        link: "https://www.fmb-bmb.be"
+        link: "https://www.fmb-bmb.be/category/sport-tourisme/sport/supermoto-fr/"
       },
       {
         id: 19,
@@ -80,7 +80,7 @@ export const seasonsData = [
         countryName: "Pays-Bas",
         type: "Compétition",
         description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
-        link: "https://www.fmb-bmb.be"
+        link: "https://www.fmb-bmb.be/category/sport-tourisme/sport/supermoto-fr/"
       },
       {
         id: 20,
@@ -93,7 +93,7 @@ export const seasonsData = [
         countryName: "Belgique",
         type: "Compétition",
         description: "Manche du championnat de Belgique Supermoto 2027.",
-        link: "https://www.fmb-bmb.be"
+        link: "https://www.fmb-bmb.be/category/sport-tourisme/sport/supermoto-fr/"
       },
       {
         id: 21,
