@@ -6,7 +6,7 @@ export const seasonsData = [
     events: [
       {
         id: 14,
-        title: "Mettet - 1er manche du championnat de Belgique",
+        title: "Mettet - Championnat de Belgique Supermoto",
         dateDisplay: "6 et 7 mars 2027",
         startDateISO: "2027-03-06",
         endDateISO: "2027-03-07",
