@@ -2,8 +2,113 @@ export const seasonsData = [
   {
     year: 2027,
     title: "Saison 2027",
-    isComingSoon: true, // <-- Active automatiquement le composant "À venir / Chargement"
-    events: []
+    isComingSoon: false,
+    events: [
+      {
+        id: 14,
+        title: "Mettet - 1er manche du championnat de Belgique",
+        dateDisplay: "6 et 7 mars 2027",
+        startDateISO: "2027-03-06",
+        endDateISO: "2027-03-07",
+        location: "Mettet",
+        country: "be",
+        countryName: "Belgique",
+        type: "Compétition",
+        description: "Première manche du championnat de Belgique Supermoto 2027.",
+        link: "https://www.fmb-bmb.be"
+      },
+      {
+        id: 15,
+        title: "Emmen - Championnat de Belgique Supermoto",
+        dateDisplay: "13 et 14 mars 2027 (À confirmer)",
+        startDateISO: "2027-03-13",
+        endDateISO: "2027-03-14",
+        location: "Emmen",
+        country: "nl",
+        countryName: "Pays-Bas",
+        type: "Compétition",
+        description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
+        link: "https://www.fmb-bmb.be"
+      },
+      {
+        id: 16,
+        title: "Chimay - Championnat de Belgique Supermoto",
+        dateDisplay: "3 et 4 avril 2027",
+        startDateISO: "2027-04-03",
+        endDateISO: "2027-04-04",
+        location: "Chimay",
+        country: "be",
+        countryName: "Belgique",
+        type: "Compétition",
+        description: "Manche du championnat de Belgique Supermoto 2027.",
+        link: "https://www.fmb-bmb.be"
+      },
+      {
+        id: 17,
+        title: "Bilstain - Championnat de Belgique Supermoto",
+        dateDisplay: "8 et 9 mai 2027 (À confirmer)",
+        startDateISO: "2027-05-08",
+        endDateISO: "2027-05-09",
+        location: "Bilstain",
+        country: "be",
+        countryName: "Belgique",
+        type: "Compétition",
+        description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
+        link: "https://www.fmb-bmb.be"
+      },
+      {
+        id: 18,
+        title: "Enter - Championnat de Belgique Supermoto",
+        dateDisplay: "12 et 13 juin 2027 (À confirmer)",
+        startDateISO: "2027-06-12",
+        endDateISO: "2027-06-13",
+        location: "Enter",
+        country: "nl",
+        countryName: "Pays-Bas",
+        type: "Compétition",
+        description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
+        link: "https://www.fmb-bmb.be"
+      },
+      {
+        id: 19,
+        title: "Berghem - Championnat de Belgique Supermoto",
+        dateDisplay: "14 et 15 août 2027 (À confirmer)",
+        startDateISO: "2027-08-14",
+        endDateISO: "2027-08-15",
+        location: "Berghem",
+        country: "nl",
+        countryName: "Pays-Bas",
+        type: "Compétition",
+        description: "Manche du championnat de Belgique Supermoto 2027 (dates à confirmer / TBC).",
+        link: "https://www.fmb-bmb.be"
+      },
+      {
+        id: 20,
+        title: "Battice - Championnat de Belgique Supermoto",
+        dateDisplay: "18 et 19 septembre 2027",
+        startDateISO: "2027-09-18",
+        endDateISO: "2027-09-19",
+        location: "Battice",
+        country: "be",
+        countryName: "Belgique",
+        type: "Compétition",
+        description: "Manche du championnat de Belgique Supermoto 2027.",
+        link: "https://www.fmb-bmb.be"
+      },
+      {
+        id: 21,
+        title: "40ème Superbiker de Mettet",
+        dateDisplay: "8 au 10 octobre 2027",
+        startDateISO: "2027-10-08",
+        endDateISO: "2027-10-10",
+        location: "Mettet – Superbiker",
+        country: "be",
+        countryName: "Belgique",
+        type: "Compétition",
+        description: "Objectif majeur de la saison ! Participation aux qualifications du mythique Superbiker.",
+        link: "https://www.superbiker.com"
+      }
+    ]
   },
   {
     year: 2026,
